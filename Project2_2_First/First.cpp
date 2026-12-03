@@ -19,16 +19,16 @@ int APIENTRY WinMain(_In_ HINSTANCE hInstance, _In_opt_ HINSTANCE hPrevInstance,
 
 
 	// 윈도우 클래스 구조체 초기화
+	WndClass.style = CS_HREDRAW | CS_VREDRAW;						// 가로/세로 크기 변경 시 창 전체 다시 그리기
+	WndClass.lpfnWndProc = WndProc;								    // 메시지를 처리할 윈도우 프로시저 함수 지정
 	WndClass.cbClsExtra = 0;										// 클래스 추가 메모리 크기 (사용 안 함)
 	WndClass.cbWndExtra = 0;										// 윈도우 추가 메모리 크기 (사용 안 함)
-	WndClass.hbrBackground = (HBRUSH)GetStockObject(WHITE_BRUSH);	// 배경 브러시 (흰색)
-	WndClass.hCursor = LoadCursor(NULL, IDC_ARROW);				    // 마우스 커서 (기본 화살표)
-	WndClass.hIcon = LoadIcon(NULL, IDI_APPLICATION);	            // 프로그램 아이콘 (기본 아이콘)
 	WndClass.hInstance = hInstance;							        // 이 클래스를 등록하는 인스턴스 핸들
-	WndClass.lpfnWndProc = WndProc;								    // 메시지를 처리할 윈도우 프로시저 함수 지정
-	WndClass.lpszClassName = lpszClass;								// 윈도우 클래스 이름 지정
+	WndClass.hIcon = LoadIcon(NULL, IDI_APPLICATION);	            // 프로그램 아이콘 (기본 아이콘)
+	WndClass.hCursor = LoadCursor(NULL, IDC_ARROW);				    // 마우스 커서 (기본 화살표)
+	WndClass.hbrBackground = (HBRUSH)GetStockObject(WHITE_BRUSH);	// 배경 브러시 (흰색)
 	WndClass.lpszMenuName = NULL;									// 메뉴 리소스 이름 (메뉴 없음)
-	WndClass.style = CS_HREDRAW | CS_VREDRAW;						// 가로/세로 크기 변경 시 창 전체 다시 그리기
+	WndClass.lpszClassName = lpszClass;								// 윈도우 클래스 이름 지정
 	RegisterClass(&WndClass);										// 운영체제에 윈도우 클래스 등록
 
 
