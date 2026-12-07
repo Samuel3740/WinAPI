@@ -89,6 +89,11 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT iMessage, WPARAM wParam, LPARAM lParam)
 		case ID_MENU_CLOSE:
 			DestroyWindow(hWnd);
 			break;
+		case ID_MENU_RECOVER:
+			MessageBox(hWnd, TEXT("Clicked Recover!"), TEXT("Menu"), MB_OK);
+			UpdateWindow(GetDlgItem(hWnd, 100));                         // 무효 영역(0인 영역)이 없으면 스킵, 있으면 WM_PAINT 호출
+			SendMessage(GetDlgItem(hWnd, 100), WM_LBUTTONDOWN, 0, 0);    // 자식 윈도우에게 메시지 전달
+			break;
 		}
 		return 0;
 	case WM_PAINT:
