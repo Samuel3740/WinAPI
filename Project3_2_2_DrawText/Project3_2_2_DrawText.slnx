@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Project4_1_2_KeyDown.vcxproj" Id="dfdad55e-7cb0-4812-b4b3-558f4d725117" />
+  <Project Path="Project3_2_2_DrawText.vcxproj" Id="c66df70c-8da8-43e0-9f58-b24f80801c07" />
 </Solution>

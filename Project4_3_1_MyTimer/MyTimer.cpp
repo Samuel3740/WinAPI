@@ -3,7 +3,7 @@
 
 LRESULT CALLBACK WndProc(HWND, UINT, WPARAM, LPARAM);	// 윈도우 프로시저 함수 전방 선언 (윈도우로 들어오는 메시지를 처리)
 HINSTANCE g_hInst;										// 현재 프로그램의 인스턴스 핸들을 전역으로 보관
-LPCTSTR lpszClass = TEXT("First");						// 윈도우 클래스 이름 및 창 제목으로 사용할 문자열
+LPCTSTR lpszClass = TEXT("MyTimer");						// 윈도우 클래스 이름 및 창 제목으로 사용할 문자열
 
 
 // Win32 GUI 프로그램의 진입점 함수 (SAL 주석 _In_, _In_opt_ 포함)
@@ -77,6 +77,7 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT iMessage, WPARAM wParam, LPARAM lParam)
 		EndPaint(hWnd, &ps);										// 그리기 종료 및 DC 해제
 		return 0;
 	case WM_DESTROY:												// 창이 닫혀 파괴될 때 발생하는 메시지
+		KillTimer(hWnd, 1);											// 타이머 제거
 		PostQuitMessage(0);											// 메시지 큐에 WM_QUIT을 넣어 메시지 루프 종료
 		return 0;
 	}

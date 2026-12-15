@@ -22,9 +22,9 @@
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
     <ProjectGuid>{dfdad55e-7cb0-4812-b4b3-558f4d725117}</ProjectGuid>
-    <RootNamespace>Project412KeyDown</RootNamespace>
+    <RootNamespace>Project413KeyDown</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
-    <ProjectName>Project4_1_2_KeyDown</ProjectName>
+    <ProjectName>Project4_1_3_KeyDown</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
