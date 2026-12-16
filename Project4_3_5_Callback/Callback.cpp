@@ -59,7 +59,7 @@ void CALLBACK TimerProc(HWND hWnd, UINT iMessage, UINT_PTR idEvent, DWORD dwTime
 	HDC hdc;
 	int i;
 	hdc = GetDC(hWnd);											// DC 핸들 획득
-	for (i = 0; i < 10; i++) {									// 랜덤 위치에 랜덤 색상 점 찍기
+	for (i = 0; i < 1000; i++) {									// 랜덤 위치에 랜덤 색상 점 찍기
 		SetPixel(hdc, rand() % 500, rand() % 500,
 			RGB(rand() % 256, rand() % 256, rand() % 256));
 	}
